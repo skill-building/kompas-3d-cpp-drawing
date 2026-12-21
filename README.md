@@ -160,6 +160,11 @@ The application will attempt to connect to KOMPAS-3D, open the CAD application, 
 
 ---
 
+<img width="1912" height="1015" alt="image" src="https://github.com/user-attachments/assets/1732eb46-c8dc-454c-9b8a-f706df8ed654" />
+
+<img width="462" height="656" alt="image" src="https://github.com/user-attachments/assets/f4e4f367-28d9-45a4-8cf1-5319ab5b51a8" />
+
+
 ## How It Works
 
 The application follows this sequence:
