@@ -25,6 +25,7 @@ The generated part consists of an elongated plate with two circular holes, inclu
 | Outer end radius | R30 mm |
 | Drawing position | Sheet center |
 | Drawing type | 2D engineering drawing |
+<img width="1005" height="531" alt="image" src="https://github.com/user-attachments/assets/0631b4aa-fc02-476d-a2d9-8ea9c4d125b8" />
 
 ### Generated Geometry
 
