@@ -1,0 +1,27 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build files
+Debug/
+Release/
+x64/
+x86/
+build/
+out/
+
+# Compiled files
+*.obj
+*.o
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.pch
+
+# Temporary files
+*.tmp
+*.logUpgradeLog.htm

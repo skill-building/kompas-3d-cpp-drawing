@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="KompassProject/KompassProject.vcxproj" Id="03dd7910-2784-4522-9d79-0dc03745486e" />
+</Solution>
